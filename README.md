@@ -1,6 +1,6 @@
 # Olá! Eu sou Adrielly Victória Maciel Santos 👋
 
-Estudante de **Técnico em Informática** e participante da trilha de **Desenvolvimento Frontend no Programa Trilhas**, explorando o universo da tecnologia para me preparar para o mercado de trabalho e construir uma base sólida na área de Tecnologia da Informação.
+Estudo no curso de **Técnico em Informática** e partico da trilha de **Desenvolvimento Front-end no Programa Trilhas**, explorando o universo da tecnologia para me preparar para o mercado de trabalho e construir uma base sólida na área de Tecnologia da Informação.
 
 ## 🌱 Sobre mim e minha trajetória
 - 💻 **Formação Técnica:** Cursando **Técnico em Informática**, onde venho aprendendo os fundamentos do mundo tecnológico e desenvolvendo habilidades práticas para minha evolução profissional.
